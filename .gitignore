@@ -1,0 +1,53 @@
+# Операционные системы
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Редакторы и IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Node.js (если используется)
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
+
+# Логи
+logs/
+*.log
+
+# Временные файлы
+tmp/
+temp/
+*.tmp
+
+# Сборка
+dist/
+build/
+*.min.js
+
+# Очистка кэша браузера
+.cache/
+
+# Персональные файлы
+.env
+*.env.local
+config.local.js
+
+# Тестовые файлы
+coverage/
+.nyc_output/
+
+# Яндекс Игр
+*.backup
